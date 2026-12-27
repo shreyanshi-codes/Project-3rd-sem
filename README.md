@@ -4,12 +4,13 @@ A structure-based analysis of how the cancer drug erlotinib binds the EGFR kinas
 
 ## Research question
 Which residues of EGFR contact erlotinib, and what types of interactions hold the drug in the binding pocket?
+![Erlotinib in the EGFR pocket](pocket.png)
 
 ## Background
-[Write 4–5 sentences from UniProt entry P00533: what EGFR does, where it sits in the cell, why it matters in cancer, and why erlotinib targets it.]
+The epidermal growth factor receptor (EGFR) is a receptor tyrosine kinase found in the cell membrane. When a growth factor such as EGF binds its extracellular region, EGFR forms dimers and its intracellular kinase domain phosphorylates tyrosine residues, activating signalling pathways such as RAS–MAPK and PI3K–AKT that control cell growth, survival and proliferation. Overactive EGFR, through overexpression or activating mutations, is implicated in several cancers, including non-small cell lung cancer. Erlotinib is an ATP-competitive inhibitor that binds the kinase domain's ATP pocket and blocks this signalling. The structure analysed here (PDB 1M17) is the EGFR kinase domain in complex with erlotinib.
 
 ## Data sources
-- RCSB Protein Data Bank, entry 1M17 (X-ray crystallography, resolution [x.x Å]). Accessed 27 Dec 2026.
+- RCSB Protein Data Bank, entry 1M17 (X-ray crystallography, resolution 2.60 Å). Accessed 27 Dec 2026.
 - UniProt, entry P00533 (human EGFR). Accessed 27 Dec 2026.
 
 ## Methods
@@ -49,7 +50,7 @@ jupyter notebook egfr_project.ipynb
 Run the cells from top to bottom.
 
 ## References
-- [Original 1M17 paper: authors, title, journal, year. Find it on the RCSB 1M17 page.]
+- Stamos J, Sliwkowski MX, Eigenbrot C. Structure of the epidermal growth factor receptor kinase domain alone and in complex with a 4-anilinoquinazoline inhibitor. J Biol Chem. 2002;277(48):46265–46272.
 - RCSB PDB: https://www.rcsb.org
 - UniProt: https://www.uniprot.org
 - Biopython and py3Dmol documentation.
